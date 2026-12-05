@@ -18,7 +18,7 @@
 		"xz-decompress": "0.2.3"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.6.4",
+		"@biomejs/biome": "2.6.9",
 		"@types/node": "26.6.11",
 		"esbuild": "0.28.2",
 		"typescript": "7.0.2"
